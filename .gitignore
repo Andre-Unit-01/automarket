@@ -1,0 +1,26 @@
+#Dependencies
+node_modules/
+
+#Build output
+dist/
+coverage/
+
+#Enviroment variables and secrets
+server/.env
+client/.env.local
+.env
+.env.local
+.env.*.local
+
+#Keep environment templates in Git
+!.env.sample
+!.env.example
+
+# Logs
+*.log
+logs/
+
+#Operating system files
+.DS_Store
+Thumbs.db
+

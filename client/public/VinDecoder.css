@@ -1,0 +1,179 @@
+.vin-page {
+  width: 100%;
+  min-height: 80vh;
+  padding: 48px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: #f4f6f9;
+}
+
+.vin-card {
+  width: 100%;
+  max-width: 850px;
+  padding: 36px;
+  background: #ffffff;
+  border: 1px solid #e3e7ed;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+}
+
+.vin-heading {
+  margin-bottom: 30px;
+}
+
+.vin-eyebrow {
+  margin: 0 0 8px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.vin-heading h1,
+.vin-results-heading h2 {
+  margin: 0 0 12px;
+  color: #172033;
+}
+
+.vin-heading h1 {
+  font-size: 32px;
+}
+
+.vin-heading > p:last-child {
+  max-width: 600px;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.vin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vin-form label {
+  color: #273449;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.vin-input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  outline: none;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.vin-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.vin-hint {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.vin-button {
+  margin-top: 10px;
+  padding: 14px;
+  color: #ffffff;
+  background: #1d4ed8;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.vin-button:hover:not(:disabled) {
+  background: #1e40af;
+}
+
+.vin-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.vin-error {
+  padding: 12px;
+  color: #b42318;
+  background: #fef3f2;
+  border: 1px solid #fecdca;
+  border-radius: 7px;
+  font-size: 14px;
+}
+
+.vin-results {
+  margin-top: 35px;
+  padding-top: 25px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.vin-results-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.vin-results-heading h2 {
+  font-size: 22px;
+}
+
+.vin-source {
+  padding: 6px 10px;
+  color: #166534;
+  background: #dcfce7;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.vin-results-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.vin-result-field {
+  min-width: 0;
+  padding: 15px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+}
+
+.vin-result-field span {
+  display: block;
+  margin-bottom: 7px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.vin-result-field strong {
+  display: block;
+  overflow-wrap: anywhere;
+  color: #172033;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .vin-card {
+    padding: 22px;
+  }
+
+  .vin-results-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vin-heading h1 {
+    font-size: 26px;
+  }
+}
