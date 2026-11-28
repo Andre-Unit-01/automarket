@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { decodeVehicleVin } from "../services/api.js";
-import "../../public/VinDecoder.css";
+import "./VinDecoder.css";
 
 //Letters that are not allowed in standard VINs.
 const invalidCharacters = ["I", "O", "Q"];

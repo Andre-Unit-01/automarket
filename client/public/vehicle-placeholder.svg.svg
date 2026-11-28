@@ -1,0 +1,14 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#e2e8f0"></rect>
+  <g fill="#94a3b8">
+    <path d="M130 300 L180 210 Q195 185 225 185 H550 Q580 185 600 215 L670 300 V365 H130 Z"></path>
+    <rect x="95" y="290" width="610" height="95" rx="25"></rect>
+    <circle cx="240" cy="375" r="48" fill="#475569"></circle>
+    <circle cx="240" cy="375" r="22" fill="#cbd5e1"></circle>
+    <circle cx="560" cy="375" r="48" fill="#475569"></circle>
+    <circle cx="560" cy="375" r="22" fill="#cbd5e1"></circle>
+  </g>
+  <path d="M230 210 H535 L595 290 H175 Z" fill="#cbd5e1"></path>
+  <text x="400" y="455" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#475569">Vehicle image unavailable</text>
+</svg>

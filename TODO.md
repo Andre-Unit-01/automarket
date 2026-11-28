@@ -270,45 +270,45 @@ The Express starter mounts its API router at `/api/v1`. Add the vehicle and rese
 
 ## 9. Integrate the NHTSA VIN decoder
 
-- [ ] Review the NHTSA vPIC API documentation: https://vpic.nhtsa.dot.gov/api/
-- [ ] Create the integration in `server/src/services/nhtsa.js`
-- [ ] Keep the NHTSA request on the Express backend; do not call NHTSA directly from React
-- [ ] Use Axios to call `DecodeVinValuesExtended`
-- [ ] Set a request timeout
-- [ ] Implement `POST /api/v1/vehicles/decode-vin` in `server/src/api/vehicles.js`
-- [ ] Validate that a submitted VIN is 17 characters before calling NHTSA
-- [ ] Extract available fields:
-  - [ ] Model year
-  - [ ] Make
-  - [ ] Model
-  - [ ] Manufacturer
-  - [ ] Body class or vehicle type, when available
-  - [ ] Engine information, when available
-- [ ] Normalize missing or empty values instead of assuming every VIN has every field
-- [ ] Return a consistent JSON response to React
-- [ ] Handle invalid VINs, missing fields, NHTSA errors, and request timeouts
-- [ ] Test with a sample VIN and an invalid VIN
+- [x] Review the NHTSA vPIC API documentation: https://vpic.nhtsa.dot.gov/api/
+- [x] Create the integration in `server/src/services/nhtsa.js`
+- [x] Keep the NHTSA request on the Express backend; do not call NHTSA directly from React
+- [x] Use Axios to call `DecodeVinValuesExtended`
+- [x] Set a request timeout
+- [x] Implement `POST /api/v1/vehicles/decode-vin` in `server/src/api/vehicles.js`
+- [x] Validate that a submitted VIN is 17 characters before calling NHTSA
+- [x] Extract available fields:
+  - [x] Model year
+  - [x] Make
+  - [x] Model
+  - [x] Manufacturer
+  - [x] Body class or vehicle type, when available
+  - [x] Engine information, when available
+- [x] Normalize missing or empty values instead of assuming every VIN has every field
+- [x] Return a consistent JSON response to React
+- [x] Handle invalid VINs, missing fields, NHTSA errors, and request timeouts
+- [x] Test with a sample VIN and an invalid VIN
 
 ## 10. Build the React application and pages
 
-- [ ] Configure React Router in the existing `client/src/App.jsx`
-- [ ] Create a reusable Axios instance in `client/src/services/api.js`
-- [ ] Read the backend URL from `VITE_API_URL`
-- [ ] Create the navigation bar in `Navbar.jsx`
-- [ ] Create the footer in `Footer.jsx`
-- [ ] Create reusable loading, error, and empty-state UI
-- [ ] Build `Home.jsx` with a marketplace introduction and featured vehicles
-- [ ] Build `Vehicles.jsx` as the main inventory page
-- [ ] Build `VehicleCard.jsx` to display a vehicle image, year, make, model, mileage, and price
-- [ ] Build `VehicleFilters.jsx` for search, make, and price filters
-- [ ] Build `VehicleDetails.jsx` for vehicle information and reservation action
-- [ ] Build `VinDecoder.jsx` with a VIN input and decoded results
-- [ ] Build `ReservationForm.jsx` for customer details
-- [ ] Build `ReservationConfirmation.jsx` to show a submitted reservation
-- [ ] Build `NotFound.jsx` for unknown routes
-- [ ] Add responsive styling for desktop and mobile
-- [ ] Format prices as USD currency
-- [ ] Add a fallback image if a vehicle image fails to load
+- [x] Configure React Router in the existing `client/src/App.jsx`
+- [x] Create a reusable Axios instance in `client/src/services/api.js`
+- [x] Read the backend URL from `VITE_API_URL`
+- [x] Create the navigation bar in `Navbar.jsx`
+- [x] Create the footer in `Footer.jsx`
+- [x] Create reusable loading, error, and empty-state UI
+- [x] Build `Home.jsx` with a marketplace introduction and featured vehicles
+- [x] Build `Vehicles.jsx` as the main inventory page
+- [x] Build `VehicleCard.jsx` to display a vehicle image, year, make, model, mileage, and price
+- [x] Build `VehicleFilters.jsx` for search, make, and price filters
+- [x] Build `VehicleDetails.jsx` for vehicle information and reservation action
+- [x] Build `VinDecoder.jsx` with a VIN input and decoded results
+- [x] Build `ReservationForm.jsx` for customer details
+- [x] Build `ReservationConfirmation.jsx` to show a submitted reservation
+- [x] Build `NotFound.jsx` for unknown routes
+- [x] Add responsive styling for desktop and mobile
+- [x] Format prices as USD currency
+- [x] Add a fallback image if a vehicle image fails to load
 
 ## 11. Build the reservation API and customer flow
 

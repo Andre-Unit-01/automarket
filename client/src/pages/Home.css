@@ -1,0 +1,274 @@
+.home {
+  width: 100%;
+  color: #111827;
+}
+
+.hero {
+  background-color: #f3f6fb;
+  padding: 80px 24px;
+}
+
+.hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.hero-label,
+.section-label {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.hero-content h1 {
+  font-size: clamp(40px, 5vw, 64px);
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.hero-content h1 span {
+  color: #2563eb;
+  display: block;
+}
+
+.hero-content > p {
+  color: #6b7280;
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 500px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-light {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 20px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+}
+
+.btn-secondary {
+  background-color: white;
+  color: #111827;
+  border: 1px solid #d1d5db;
+}
+
+.btn-secondary:hover {
+  background-color: #e5e7eb;
+}
+
+.hero-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.hero-features div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+.hero-features svg {
+  color: #2563eb;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.benefits {
+  padding: 70px 24px;
+}
+
+.benefits-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.benefit-card {
+  padding: 30px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.benefit-card svg {
+  color: #2563eb;
+}
+
+.benefit-card h3 {
+  margin: 18px 0 10px;
+}
+
+.benefit-card p {
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.featured {
+  background-color: #f9fafb;
+  padding: 75px 24px;
+}
+
+.featured-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.featured-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.featured-heading h2,
+.vin-cta h2 {
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.featured-heading p,
+.vin-cta p {
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.featured-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.featured-placeholder {
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 55px 20px;
+  text-align: center;
+}
+
+.featured-placeholder > svg {
+  color: #2563eb;
+}
+
+.featured-placeholder h3 {
+  margin: 18px 0 10px;
+}
+
+.featured-placeholder p {
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+.vin-cta {
+  background-color: #111827;
+  color: white;
+  padding: 65px 24px;
+}
+
+.vin-cta-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.vin-cta p {
+  color: #d1d5db;
+  max-width: 650px;
+}
+
+.btn-light {
+  background-color: white;
+  color: #111827;
+  white-space: nowrap;
+}
+
+.btn-light:hover {
+  background-color: #e5e7eb;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .hero {
+    padding: 50px 20px;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image img {
+    height: 280px;
+  }
+
+  .benefits-container {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .vin-cta-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 40px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-buttons a {
+    width: 100%;
+  }
+}

@@ -1,10 +1,10 @@
 import axios from "axios";
 
-//The address of our Express API use localhost:5000
+// Get the backend URL from the Vite environment variable.
+const API_BASE_URL =
+  import.meta.env.VITE_API_URL || "http://localhost:5000/api/v1";
 
-const API_BASE_URL = "http://localhost/api/v1";
-
-//Create an Axios instance.
+// Create an Axios instance.
 const api = axios.create({
   baseURL: API_BASE_URL,
   timeout: 15000,
@@ -13,25 +13,38 @@ const api = axios.create({
   },
 });
 
-//sends a VIN to our Express backend for decodingexport async function decodeVehicleVin(vin){
+// Retrieve vehicles from the backend.
+export async function getVehicles(params = {}) {
+  const response = await api.get("/vehicles", { params });
+  return response.data;
+}
+
+// Retrieve one vehicle using its ID.
+export async function getVehicleById(id) {
+  const response = await api.get(`/vehicles/${encodeURIComponent(id)}`);
+
+  return response.data;
+}
+
+// Send a VIN to the Express backend for decoding.
 export async function decodeVehicleVin(vin) {
   try {
-    //Sends a POST request with the VIN inside the request body.
+    // Send the VIN inside the POST request body.
     const response = await api.post("/vehicles/decode-vin", {
       vin,
     });
 
-    // Return the data sent back by Express
+    // Return the data sent back by Express.
     return response.data;
   } catch (error) {
-    //Get the error message returned by our backend, if avaliable.
+    // Get the error message returned by the backend, if available.
     const message =
       error.response?.data?.error?.message ||
       (error.request
-        ? "Could not connect to the server. Check that your backend is running"
-        : error.message || "Something went wrong");
+        ? "Could not connect to the server. Check that your backend is running."
+        : error.message || "Something went wrong.");
 
-    //Pass the error to the component that called this function
+    // Pass the error message to the component.
     throw new Error(message);
   }
 }

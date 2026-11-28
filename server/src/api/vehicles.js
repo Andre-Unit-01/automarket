@@ -7,8 +7,12 @@ const router = Router();
 
 router.post("/decode-vin", async (req, res, next) => {
   try {
-    // Extract the VIN from the request body.
-    const { vin } = req.body;
+    // Check what Express received from the request.
+    console.log("Request Content-Type:", req.headers["content-type"]);
+    console.log("Parsed Request Body:", req.body);
+
+    // Safely extract the VIN.
+    const { vin } = req.body || {};
 
     // Make sure the VIN is a string.
     if (typeof vin !== "string") {

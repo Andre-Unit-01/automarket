@@ -1,14 +1,19 @@
 import express from "express";
 import helmet from "helmet";
+import cors from "cors";
 import morgan from "morgan";
 import api from "./api/index.js";
 import * as middlewares from "./middlewares.js";
 
 const app = express();
 
+//Log incoming HTTP requests.
 app.use(morgan("dev"));
+
+//Add security from the React frontend
 app.use(helmet());
-app.use("/api/v1", api);
+
+//Allow requests from the React frontend.
 app.use(
   cors({
     origin: process.env.CLIENT_URL || "http://localhost:5173",
