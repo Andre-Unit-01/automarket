@@ -223,6 +223,16 @@ router.get("/", async (req, res, next) => {
     // Retrieve vehicles
     const vehicles = await Vehicle.find(filter).sort(sortOrder);
 
+    // Temporarily inspect the image URLs returned by MongoDB.
+    console.log(
+      "Vehicle image URLs:",
+      vehicles.map((vehicle) => ({
+        make: vehicle.make,
+        model: vehicle.model,
+        imageUrl: vehicle.imageUrl,
+      })),
+    );
+
     return res.status(200).json({
       success: true,
       count: vehicles.length,

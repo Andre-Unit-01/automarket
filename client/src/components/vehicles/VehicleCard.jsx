@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import "./VehicleCard.css";
 
@@ -27,8 +27,12 @@ function formatMileage(mileage) {
 }
 
 function VehicleCard({ vehicle }) {
-  // Remember whether the original vehicle image failed to load.
   const [imageFailed, setImageFailed] = useState(false);
+
+  // Reset the image error when a different vehicle is displayed.
+  useEffect(() => {
+    setImageFailed(false);
+  }, [vehicle._id, vehicle.imageUrl]);
 
   // Use the fallback image if the original image is missing or broken.
   const imageSource =
@@ -74,7 +78,10 @@ function VehicleCard({ vehicle }) {
           >
             View Details
           </Link>
-          <Link to={`/reservation/${vehicle._id}`}>Reserve This Vehicle</Link>
+
+          {vehicle.status === "available" && (
+            <Link to={`/reservation/${vehicle._id}`}>Reserve This Vehicle</Link>
+          )}
         </div>
       </div>
     </article>

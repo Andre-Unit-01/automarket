@@ -14,6 +14,7 @@ import ReservationConfirmation from "./pages/ReservationConfirmation.jsx";
 import NotFound from "./pages/NotFound.jsx";
 
 import "./App.css";
+import "./redesign.css";
 
 function App() {
   return (

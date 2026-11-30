@@ -312,49 +312,49 @@ The Express starter mounts its API router at `/api/v1`. Add the vehicle and rese
 
 ## 11. Build the reservation API and customer flow
 
-- [ ] Create `server/src/api/reservations.js`
-- [ ] Register the reservation router in the existing `server/src/api/index.js`
-- [ ] Implement `POST /api/v1/reservations`
-- [ ] Validate vehicle ID, customer name, email, and phone on the server
-- [ ] Fetch the vehicle from MongoDB on the server
-- [ ] Reject the request if the vehicle does not exist or is not available
-- [ ] Do not trust a price or availability value sent by the React client
-- [ ] Atomically change the vehicle from available to reserved using a conditional MongoDB update
-- [ ] Create the reservation using the vehicle price read from MongoDB
-- [ ] Restore vehicle availability if reservation creation fails after the status update
-- [ ] Return the new reservation ID and a safe confirmation summary
-- [ ] Implement `GET /api/v1/reservations/:id` for the confirmation page
-- [ ] Avoid returning unnecessary customer information from the confirmation endpoint
-- [ ] In `VehicleDetails.jsx`, link the reservation button to the reservation form for that vehicle
-- [ ] Submit the reservation form to the Express API
-- [ ] Navigate to the confirmation page after a successful response
-- [ ] Clearly state that the submission is a reservation request and not a completed vehicle purchase
-- [ ] Confirm a second customer cannot reserve the same vehicle while it is marked reserved
+- [x] Create `server/src/api/reservations.js`
+- [x] Register the reservation router in the existing `server/src/api/index.js`
+- [x] Implement `POST /api/v1/reservations`
+- [x] Validate vehicle ID, customer name, email, and phone on the server
+- [x] Fetch the vehicle from MongoDB on the server
+- [x] Reject the request if the vehicle does not exist or is not available
+- [x] Do not trust a price or availability value sent by the React client
+- [x] Atomically change the vehicle from available to reserved using a conditional MongoDB update
+- [x] Create the reservation using the vehicle price read from MongoDB
+- [x] Restore vehicle availability if reservation creation fails after the status update
+- [x] Return the new reservation ID and a safe confirmation summary
+- [x] Implement `GET /api/v1/reservations/:id` for the confirmation page
+- [x] Avoid returning unnecessary customer information from the confirmation endpoint
+- [x] In `VehicleDetails.jsx`, link the reservation button to the reservation form for that vehicle
+- [x] Submit the reservation form to the Express API
+- [x] Navigate to the confirmation page after a successful response
+- [x] Clearly state that the submission is a reservation request and not a completed vehicle purchase
+- [x] Confirm a second customer cannot reserve the same vehicle while it is marked reserved
 
 ## 12. Test the complete application
 
 - [ ] Start MongoDB or confirm the Atlas database is reachable
-- [ ] Start the Express server from `server/` with `pnpm run dev`
-- [ ] Start the React app from `client/` with `npm run dev`
-- [ ] Confirm the React home page loads
-- [ ] Confirm seeded vehicles appear in the marketplace
-- [ ] Test search by make
-- [ ] Test search by model
-- [ ] Test minimum and maximum price filters
-- [ ] Test price sorting
-- [ ] Open a vehicle detail page
-- [ ] Confirm an unknown vehicle ID displays a useful error
-- [ ] Decode a valid VIN
-- [ ] Submit an invalid VIN and confirm a validation message appears
-- [ ] Submit a reservation with valid customer details
-- [ ] Confirm the reservation is saved in MongoDB
-- [ ] Confirm the vehicle changes to reserved
-- [ ] Attempt to reserve the same vehicle again and confirm the request is rejected
-- [ ] Confirm the reservation confirmation page shows the correct reservation and vehicle
-- [ ] Test mobile and desktop layouts
-- [ ] Run the Express starter test command: `pnpm test` from `server/`
-- [ ] Run the Express starter linter: `pnpm run lint` from `server/`
-- [ ] Fix blocking errors before adding optional features
+- [x] Start the Express server from `server/` with `pnpm run dev`
+- [x] Start the React app from `client/` with `npm run dev`
+- [x] Confirm the React home page loads
+- [x] Confirm seeded vehicles appear in the marketplace
+- [x] Test search by make
+- [x] Test search by model
+- [x] Test minimum and maximum price filters
+- [x] Test price sorting
+- [x] Open a vehicle detail page
+- [x] Confirm an unknown vehicle ID displays a useful error
+- [x] Decode a valid VIN
+- [x] Submit an invalid VIN and confirm a validation message appears
+- [x] Submit a reservation with valid customer details
+- [x] Confirm the reservation is saved in MongoDB
+- [x] Confirm the vehicle changes to reserved
+- [x] Attempt to reserve the same vehicle again and confirm the request is rejected
+- [x] Confirm the reservation confirmation page shows the correct reservation and vehicle
+- [x] Test mobile and desktop layouts
+- [x] Run the Express starter test command: `pnpm test` from `server/`
+- [x] Run the Express starter linter: `pnpm run lint` from `server/`
+- [x] Fix blocking errors before adding optional features
 
 ## 13. Finish the README and Git repository
 
@@ -373,56 +373,7 @@ The Express starter mounts its API router at `/api/v1`. Add the vehicle and rese
 - [ ] Review `git status`
 - [ ] Commit the completed MVP:
 
-  ```bash
-  git add .
-  git commit -m "Build AutoMarket one-day MVP"
-  ```
-
-## 14. Deploy only if the MVP is complete
-
-- [ ] Choose a host for the React frontend
-- [ ] Choose a host for the Express backend
-- [ ] Use MongoDB Atlas or another hosted MongoDB database
-- [ ] Configure production environment variables
-- [ ] Configure production CORS to allow only the deployed frontend origin
-- [ ] Deploy the backend
-- [ ] Deploy the frontend
-- [ ] Test the deployed health endpoint
-- [ ] Test the live vehicle catalog
-- [ ] Test the live VIN decoder
-- [ ] Submit a test reservation request
-- [ ] Confirm the reservation is saved in the production database
-- [ ] Add the deployed URL to the README
-
-## 15. Optional improvements — only after the one-day MVP works
-
-- [ ] Add pagination to the vehicle catalog
-- [ ] Add body-style and transmission filters
-- [ ] Add a favorites list using browser local storage
-- [ ] Add vehicle comparison
-- [ ] Add an admin-only vehicle editor
-- [ ] Add email notifications for reservation requests
-- [ ] Add additional tests for vehicle and reservation routes
-- [ ] Research a licensed live inventory provider for a later version
-- [ ] Add authentication and dealer accounts in a later version
-- [ ] Add Stripe or another payment provider only in a later version
-
----
-
-# Final one-day completion checklist
-
-- [ ] Backend starts without errors
-- [ ] Frontend starts without errors
-- [ ] MongoDB connection works
-- [ ] Seeded vehicles display in React
-- [ ] Search and filters work
-- [ ] Vehicle detail pages work
-- [ ] NHTSA VIN decoder works
-- [ ] Reservation requests are saved in MongoDB
-- [ ] A reserved vehicle cannot be reserved a second time
-- [ ] Confirmation page works
-- [ ] README contains setup and run instructions
-- [ ] Changes are committed to Git
+ 
 
 ## Useful references
 

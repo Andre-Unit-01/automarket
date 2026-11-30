@@ -146,10 +146,6 @@ function VehicleDetails() {
               src={vehicle.imageUrl || FALLBACK_IMAGE}
               alt={`${vehicle.year} ${vehicle.make} ${vehicle.model}`}
               className="details-image"
-              onError={(event) => {
-                event.currentTarget.onerror = null;
-                event.currentTarget.src = FALLBACK_IMAGE;
-              }}
             />
           </div>
 

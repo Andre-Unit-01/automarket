@@ -104,6 +104,32 @@ const vehicleSchema = new mongoose.Schema(
   },
 );
 
+// Build a vehicle-specific image URL using CarImagesAPI.
+function getVehicleImageUrl(vehicle) {
+  const apiKey = process.env.CAR_IMAGES_API_KEY;
+
+  if (!apiKey) {
+    throw new Error("CAR_IMAGES_API_KEY is missing from server/.env");
+  }
+
+  const imageUrl = new URL("https://carimagesapi.com/image");
+
+  // Match the image using the vehicle's actual database information.
+  imageUrl.searchParams.set("make", vehicle.make);
+  imageUrl.searchParams.set("model", vehicle.model);
+  imageUrl.searchParams.set("year", String(vehicle.year));
+
+  // Request a large front three-quarter image.
+  imageUrl.searchParams.set("width", "1200");
+  imageUrl.searchParams.set("view", "front34");
+  imageUrl.searchParams.set("format", "webp");
+
+  // Authenticate using the provider's public image URL key.
+  imageUrl.searchParams.set("key", apiKey);
+
+  return imageUrl.toString();
+}
+
 vehicleSchema.index({
   make: "text",
   model: "text",
